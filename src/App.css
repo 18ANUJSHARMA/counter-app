@@ -1,0 +1,91 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+@keyframes neon-glow {
+  from {
+    box-shadow: 0 0 5px orangered, 0 0 10px orangered, 0 0 20px orangered;
+  }
+  to {
+    box-shadow: 0 0 20px orangered, 0 0 30px orangered, 0 0 40px orangered;
+  }
+}
+
+.buttons button:hover {
+  animation: neon-glow 1.5s ease-in-out infinite alternate;
+  color: orangered;
+  box-shadow: 0 0 10px orangered, 0 0 20px orangered;
+}
+
+@keyframes neon-text-glow {
+  from {
+    text-shadow: 0 0 5px orangered, 0 0 10px orangered, 0 0 20px orangered;
+  }
+  to {
+    text-shadow: 0 0 20px orangered, 0 0 30px orangered, 0 0 40px orangered;
+  }
+}
+
+h1:hover, p:hover {
+  animation: neon-text-glow 1.5s ease-in-out infinite alternate;
+  color: orangered;
+}
+
+p, h1 {
+  font-size: 2.5rem;
+}
+
+p{
+  color: white;
+  height: 30px;
+}
+
+
+
+h1{
+  color: white;
+}
